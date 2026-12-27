@@ -1,6 +1,6 @@
 # RTR Link website
 
-Static pages for [RTR Link](https://github.com/Senthamiz13/rtr310-ble-companion), published with GitHub Pages from `main`. Plain HTML and CSS, no build step.
+Static pages for [RTR Link](https://github.com/unbolted-in/rtr310-ble-companion), published with GitHub Pages from `main`. Plain HTML and CSS, no build step.
 
 | File | Page |
 |---|---|
