@@ -1,47 +1,33 @@
-# RTR Link Website
+# RTR Link website
 
-Static project landing page for the RTR Link app. It is designed for GitHub Pages and lives in its own repository so website updates and app source releases can be managed independently.
+Static pages for [RTR Link](https://github.com/Senthamiz13/rtr310-ble-companion), published with GitHub Pages from `main`. Plain HTML and CSS, no build step.
 
-The site uses a side-profile motorcycle silhouette with restrained theme accents as the RTR Link mark. The transparent image at `assets/rtr-link-bike.png` also serves as the favicon. It is fan-project artwork and does not use the TVS or Apache logo.
+| File | Page |
+|---|---|
+| `index.html` | Features, comparison, download |
+| `android-install.html` | Install the APK |
+| `ios-install.html` | Install with Xcode |
+| `google-api-key.html` | Google key for iPhone navigation |
+| `elm327.html` | Engine data adapter |
 
-## Preview locally
-
-Open `index.html` in a browser, or serve the folder with any static web server:
+## Preview
 
 ```sh
 python3 -m http.server 8000
 ```
 
-Then visit `http://localhost:8000`.
+Open <http://localhost:8000>.
 
-## Publish with GitHub Pages
+## Release a new Android version
 
-The site is plain HTML and CSS. In the GitHub repository, open **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save. GitHub Pages publishes the site at the repository's Pages URL.
+1. In the app repository raise `versionCode` and `versionName` in `android/app/build.gradle`.
+2. Build a signed release APK in Android Studio, with the same key as before.
+3. Copy it to `downloads/rtr-link-android-<version>.apk`.
+4. Change the version and the link in `index.html` and `android-install.html`.
 
-## Updating app availability
+## Pictures
 
-Edit the platform status cards in `index.html` when an iOS or Android release changes. The [iOS installation guide](ios-install.html) documents running a development build on a personal iPhone through Xcode. Link Android users to a Google Play testing/release page or a signed APK release.
+- The phone screens are HTML and CSS drawings of the app with sample values, not screenshots.
+- `app-bike.webp` and `apache-rtr-310-official.webp` are TVS product images. See [CREDITS.md](CREDITS.md).
 
-## Features, roadmap, and releases
-
-The landing page lists current app behavior, platform-specific limitations, planned work, and versioned release notes. Keep those descriptions aligned with the app source and its version metadata. Do not describe roadmap items as available features or development builds as store releases.
-
-Funding is paused. The site must not show a payment or sponsorship button until the project owner decides to reopen fundraising and verifies the payout destination.
-
-## Community feedback and traffic
-
-The landing page sends bug reports, feature requests, and requests to support other motorcycle models to GitHub Issues, and general questions/comments to GitHub Discussions. Discussions must be enabled in the app repository under **Settings → General → Features → Discussions** before the public discussions link can be used.
-
-GitHub repository **Insights → Traffic** shows repository views, unique visitors, referrers, and popular content for the last 14 days; these are repository metrics, not visits to the GitHub Pages website. To measure website page views, add a separate analytics service only after choosing one and reviewing its privacy implications.
-
-## Project status
-
-The Android 0.1.0 APK is available for direct download from the landing page. It is not a Google Play release. iPhone owners can build and install the iOS app on their own device with Xcode and a free Apple Account; the Personal Team signing expires after 7 days and must be refreshed from Xcode. There is no public iOS binary or TestFlight build. Broader iOS distribution requires Apple Developer Program membership. Current project metadata lists iOS version 1.0, build 1; that is an Xcode development build, not a public release.
-
-## Image source and rights
-
-The Apache RTR 310 product image in `assets/apache-rtr-310-official.webp` is served by the [official TVS Apache RTR 310 website](https://www.tvsmotor.com/tvs-apache/apache-rtr-310) and is reproduced without modification. TVS Motor Company retains rights to its product images and trademarks. This fan project has no endorsement or reuse license from TVS; attribution and disclaimers do not grant permission. The app-screen visuals are HTML/CSS previews, not released-app screenshots.
-
-## Independence
-
-RTR Link is an independent fan-made, open-source companion for Apache RTR owners. It complements and does not replace the official TVS app. It is not affiliated with, endorsed by, or supported by TVS Motor Company. The software is experimental, provided as-is, and used at the user's own risk. Product and company names belong to their respective owners.
+Don't use pictures that show an API key, chassis number, phone number or location.

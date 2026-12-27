@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#000000">
+<meta name="description" content="Create and restrict a Google Maps Platform API key for RTR Link navigation on iPhone.">
+<meta property="og:title" content="Google API key for iPhone | RTR Link">
+<meta property="og:description" content="Create and restrict a Google Maps Platform API key for RTR Link navigation on iPhone.">
+<title>Google API key for iPhone | RTR Link</title>
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top wrap">
+  <a class="brand" href="index.html" aria-label="RTR Link home"><img src="assets/rtr-link-bike.png" alt="" width="78" height="40"><span>RTR Link</span></a>
+  <nav aria-label="Main"><a href="index.html#features">Features</a><a href="index.html#compare">Android or iPhone</a><a href="index.html#download">Download</a><a href="index.html#guides">Guides</a><a class="gh" href="https://github.com/Senthamiz13/rtr310-ble-companion" target="_blank" rel="noreferrer">GitHub</a></nav>
+</header>
+<main id="main">
+<article class="guide"><p class="bc"><a href="index.html">RTR Link</a> / Guides</p><h1>Google API key for iPhone</h1><p class="lead">Only the iPhone app needs this. You use your own Google Cloud project, so any charges go to you.</p><ol class="st"><li><h2>Create a project</h2><ol><li>Open the <a href="https://console.cloud.google.com/" target="_blank" rel="noreferrer">Google Cloud console</a> and create a project.</li><li>Under <b>Billing</b>, link a billing account. Google asks for one even if you stay within free use.</li></ol><p>Check <a href="https://developers.google.com/maps/billing-and-pricing/pricing" target="_blank" rel="noreferrer">Google’s prices</a> and set a budget alert.</p></li><li><h2>Turn on three APIs</h2><p>Under <b>APIs &amp; Services → Library</b>, find each one and choose <b>Enable</b>:</p><ul><li><b>Navigation SDK</b> for routes and turns</li><li><b>Maps SDK for iOS</b> for the map</li><li><b>Places API (New)</b> for search</li></ul></li><li><h2>Create the key and lock it</h2><ol><li>Under <b>APIs &amp; Services → Credentials</b> choose <b>Create credentials → API key</b>.</li><li>Open the key. Under <b>Application restrictions</b> choose <b>iOS apps</b> and add your bundle ID, exactly as in <code>Local.xcconfig</code>.</li><li>Under <b>API restrictions</b> choose <b>Restrict key</b> and tick the three APIs.</li><li>Save. It can take a few minutes to work.</li></ol></li><li><h2>Paste it into RTR Link</h2><ol><li>Open <b>Navigate</b> and tap the gear.</li><li>Paste the key under <b>Google API key</b>.</li><li>Go back, accept Google’s terms and allow location. Choose <b>Always</b> if you want turns to continue while the phone is locked.</li></ol><p>The key stays on your iPhone. If you change it, close and reopen the app.</p></li><li><h2>Check it</h2><ol><li>Connect the bike and turn on <b>Send turns to the bike</b>.</li><li>On the gear screen, test an arrow.</li><li>Start a route. The line under the map should say <b>Bike accepted … turn updates</b>.</li></ol></li></ol><h2>If something goes wrong</h2><div class="tb"><table><thead><tr><th scope="col">What you see</th><th scope="col">Try this</th></tr></thead><tbody><tr><th scope="row">“Blocked by the Google Navigation SDK”, or error 0</th><td>The key’s bundle ID doesn’t match, or the Navigation SDK is not allowed for the key.</td></tr><tr><th scope="row">The map is blank</th><td>Turn on Maps SDK for iOS and check billing.</td></tr><tr><th scope="row">Search finds nothing</th><td>Turn on Places API (New) and allow it for the key.</td></tr><tr><th scope="row">The key was seen by someone else</th><td>Create a new key and delete the old one. Never show a key in a video, screenshot or issue.</td></tr></tbody></table></div><p class="mo">Back to <a href="ios-install.html">Install on iPhone</a>.</p></article>
+</main>
+<footer class="foot wrap">
+  <p>RTR Link is a fan-made project. It is not made, endorsed or supported by TVS Motor Company. TVS, Apache and RTR are trademarks of their owners, and TVS keeps all rights to the motorcycle image from its <a href="https://www.tvsmotor.com/tvs-apache/apache-rtr-310" target="_blank" rel="noreferrer">product page</a>.</p>
+  <p><a href="https://github.com/Senthamiz13/rtr310-ble-companion" target="_blank" rel="noreferrer">Source code</a> · <a href="https://github.com/Senthamiz13/rtr310-ble-companion/blob/main/LICENSE" target="_blank" rel="noreferrer">MIT licence</a> · <a href="https://github.com/Senthamiz13/rtr310-ble-companion/blob/main/THIRD_PARTY_NOTICES.md" target="_blank" rel="noreferrer">Credits</a> · <a href="https://github.com/Senthamiz13/rtr310-ble-companion/blob/main/SECURITY.md" target="_blank" rel="noreferrer">Security</a> · <a href="https://github.com/Senthamiz13/rtr310-ble-companion/issues/new/choose" target="_blank" rel="noreferrer">Report a problem</a></p>
+</footer>
+</body>
+</html>

@@ -1,5 +1,5 @@
-# Image source and rights
+# Image credits
 
-The Apache RTR 310 product image in `assets/apache-rtr-310-official.webp` is served by the [official TVS Apache RTR 310 website](https://www.tvsmotor.com/tvs-apache/apache-rtr-310). The image is reproduced without modification. TVS Motor Company retains all rights to the image and its trademarks. This project is an independent fan project and has no endorsement or reuse license from TVS. Attribution does not grant permission to reuse the image.
+`assets/app-bike.webp` and `assets/apache-rtr-310-official.webp` show the Apache RTR 310 and come from TVS Motor Company's [product page](https://www.tvsmotor.com/tvs-apache/apache-rtr-310). TVS keeps all rights to the images and its trademarks. RTR Link is an independent fan project with no licence or endorsement from TVS. This credit does not give anyone permission to reuse them.
 
-The interface previews are original HTML/CSS illustrations made for this project and are not screenshots of a released app.
+The drawings of the app were made for this project.
